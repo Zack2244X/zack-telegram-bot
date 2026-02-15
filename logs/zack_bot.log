@@ -1,0 +1,172 @@
+2026-02-13 17:17:10 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 17:18:48 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 17:18:49 │ [32mINFO[0m │ core.stream_session │ cleanup:67 │ 🧹 GC Clean-up: Removed 1 expired stream sessions from RAM.
+2026-02-13 17:19:09 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 17:19:10 │ [32mINFO[0m │ core.stream_session │ cleanup:67 │ 🧹 GC Clean-up: Removed 1 expired stream sessions from RAM.
+2026-02-13 17:27:52 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 17:28:05 │ [32mINFO[0m │ telegram.ext.Application │ start:633 │ Application started
+2026-02-13 17:28:30 │ [32mINFO[0m │ scraper.html_extractor │ scrape_url_comprehensive:367 │ ⚡ [V500] Switching to Optimized JS Rendering...
+2026-02-13 17:28:30 │ [32mINFO[0m │ scraper.browser │ get_browser_instance:31 │ 🔧 Initializing Playwright Engine...
+2026-02-13 17:28:30 │ [32mINFO[0m │ scraper.browser │ get_browser_instance:34 │ 🔄 Starting Global Playwright Browser (Architect Mode)...
+2026-02-13 17:28:30 │ [32mINFO[0m │ scraper.browser │ get_browser_instance:69 │ ✅ Global Browser is now Live and Optimized.
+2026-02-13 17:28:32 │ [32mINFO[0m │ scraper.html_extractor │ scrape_url_comprehensive:431 │ ✅ [Engine V500] (JS Mode) -> 15 Images | 0 GIFs | 4 Videos
+2026-02-13 17:28:33 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://egibest.show/embeds/?id=42037...
+2026-02-13 17:28:36 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://masukestin.com/stream/ofVy9g2ITFsSQ6X2jcIgtw/kjhhiuahiuhgihdf/1771079315/68095612/master.m3u... | Score: 600
+2026-02-13 17:28:36 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 600. Stopping search.
+2026-02-13 17:28:36 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 17:28:36 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://masukestin.com/stream/ofVy9g2ITFsSQ6X2jcIgtw/kjhhiuahiuhgihdf/1771079315... | Score: 600
+2026-02-13 17:28:36 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://masukestin.com/stream/ofVy9g2ITFsSQ6X2jcIgtw/kjhhiuahiuhgihdf/...
+2026-02-13 17:28:36 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Hidden Embed Server | SID: 15d8d5a3...
+2026-02-13 17:28:36 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://doodstream.com/e/vufu22f96m94...
+2026-02-13 17:28:53 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://uio1105mk.cloudatacdn.com/u5kj7xoouxalsdgge5ikgoqbjggwqgqf4hks6jhajsvnqtljsbmylxzyqtzq/d1la4... | Score: 365
+2026-02-13 17:28:53 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 365. Stopping search.
+2026-02-13 17:28:55 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 17:28:55 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://uio1105mk.cloudatacdn.com/u5kj7xoouxalsdgge5ikgoqbjggwqgqf4hks6jhajsvnqt... | Score: 365
+2026-02-13 17:28:55 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://uio1105mk.cloudatacdn.com/u5kj7xoouxalsdgge5ikgoqbjggwqgqf4hks...
+2026-02-13 17:28:55 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Hidden Embed Server | SID: 9f2540e1...
+2026-02-13 17:28:55 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://doodstream.com/e/oioiy7ak1weu...
+2026-02-13 17:29:11 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://uio1105mk.cloudatacdn.com/u5kj7xgouxalsdgge5ikgoqbjgaxtcgih65o4wzi5ndxlqislfp6jnia3soq/6otz0... | Score: 365
+2026-02-13 17:29:11 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 365. Stopping search.
+2026-02-13 17:29:11 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 17:29:11 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://uio1105mk.cloudatacdn.com/u5kj7xgouxalsdgge5ikgoqbjgaxtcgih65o4wzi5ndxlq... | Score: 365
+2026-02-13 17:29:11 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://uio1105mk.cloudatacdn.com/u5kj7xgouxalsdgge5ikgoqbjgaxtcgih65o...
+2026-02-13 17:29:11 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Hidden Embed Server | SID: 905fc849...
+2026-02-13 17:29:11 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://doodstream.com/e/26567kpumuv7...
+2026-02-13 17:29:28 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://uio1105mk.cloudatacdn.com/u5kj7xwouxalsdgge5ikgoqbjgexrtywpfdsnaceowzd7bidjojdjmp2ikfa/wtz8z... | Score: 365
+2026-02-13 17:29:28 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 365. Stopping search.
+2026-02-13 17:29:28 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 17:29:28 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://uio1105mk.cloudatacdn.com/u5kj7xwouxalsdgge5ikgoqbjgexrtywpfdsnaceowzd7b... | Score: 365
+2026-02-13 17:29:28 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://uio1105mk.cloudatacdn.com/u5kj7xwouxalsdgge5ikgoqbjgexrtywpfds...
+2026-02-13 17:29:28 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Hidden Embed Server | SID: 9ce4a0be...
+2026-02-13 17:29:28 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:235 │ 🧹 Filtered out m3u8: Hidden Embed Server
+2026-02-13 17:29:28 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:288 │ 📤 Dispatched 3 elite links via SID protocol.
+2026-02-13 17:34:44 │ [32mINFO[0m │ scraper.html_extractor │ scrape_url_comprehensive:431 │ ✅ [Engine V500] (Fast Mode) -> 6 Images | 0 GIFs | 6 Videos
+2026-02-13 17:34:44 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e...
+2026-02-13 17:34:44 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_360p.mp4... | Score: 436
+2026-02-13 17:34:44 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 436. Stopping search.
+2026-02-13 17:34:46 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 17:34:46 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_360p... | Score: 436
+2026-02-13 17:34:46 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/...
+2026-02-13 17:34:46 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Direct Stream | SID: 2f38269b...
+2026-02-13 17:34:46 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e...
+2026-02-13 17:34:46 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_240p.mp4... | Score: 424
+2026-02-13 17:34:46 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 424. Stopping search.
+2026-02-13 17:34:49 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 17:34:49 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_240p... | Score: 424
+2026-02-13 17:34:49 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/...
+2026-02-13 17:34:49 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Direct Stream | SID: e907c615...
+2026-02-13 17:34:49 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://hls-cdn77.xnxx-cdn.com/KBMz-07DtL3NBsZRRBdBRg==,1771...
+2026-02-13 17:34:49 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://hls-cdn77.xnxx-cdn.com/KBMz-07DtL3NBsZRRBdBRg==,1771047283/8e62f8a2-3fa8-48d0-9d4b-b754e966b... | Score: 500
+2026-02-13 17:34:49 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 500. Stopping search.
+2026-02-13 17:34:51 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 17:34:51 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://hls-cdn77.xnxx-cdn.com/KBMz-07DtL3NBsZRRBdBRg==,1771047283/8e62f8a2-3fa8... | Score: 500
+2026-02-13 17:34:51 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://hls-cdn77.xnxx-cdn.com/KBMz-07DtL3NBsZRRBdBRg==,1771047283/8e6...
+2026-02-13 17:34:51 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Direct Stream | SID: 74de44a4...
+2026-02-13 17:34:51 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e...
+2026-02-13 17:34:51 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_360p.mp4?secure=lbS1h_--... | Score: 436
+2026-02-13 17:34:51 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 436. Stopping search.
+2026-02-13 17:34:54 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 17:34:54 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_360p... | Score: 436
+2026-02-13 17:34:54 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/...
+2026-02-13 17:34:54 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Direct Script Video | SID: b5c2fc9c...
+2026-02-13 17:34:54 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:235 │ 🧹 Filtered out m3u8: Direct Stream
+2026-02-13 17:34:54 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:288 │ 📤 Dispatched 3 elite links via SID protocol.
+2026-02-13 18:51:58 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 18:52:11 │ [32mINFO[0m │ telegram.ext.Application │ start:633 │ Application started
+2026-02-13 18:52:33 │ [33mWARNING[0m │ proxy.stream_server │ proxy_handler:45 │ ⚠️ Proxy Access Denied: SID 2f38269b invalid or expired.
+2026-02-13 18:52:33 │ [33mWARNING[0m │ proxy.stream_server │ proxy_handler:45 │ ⚠️ Proxy Access Denied: SID 2f38269b invalid or expired.
+2026-02-13 18:52:33 │ [33mWARNING[0m │ proxy.stream_server │ proxy_handler:45 │ ⚠️ Proxy Access Denied: SID e907c615 invalid or expired.
+2026-02-13 18:52:33 │ [33mWARNING[0m │ proxy.stream_server │ proxy_handler:45 │ ⚠️ Proxy Access Denied: SID e907c615 invalid or expired.
+2026-02-13 18:52:33 │ [33mWARNING[0m │ proxy.stream_server │ proxy_handler:45 │ ⚠️ Proxy Access Denied: SID b5c2fc9c invalid or expired.
+2026-02-13 18:52:33 │ [33mWARNING[0m │ proxy.stream_server │ proxy_handler:45 │ ⚠️ Proxy Access Denied: SID b5c2fc9c invalid or expired.
+2026-02-13 18:53:04 │ [32mINFO[0m │ scraper.html_extractor │ scrape_url_comprehensive:431 │ ✅ [Engine V500] (Fast Mode) -> 6 Images | 0 GIFs | 6 Videos
+2026-02-13 18:53:04 │ [32mINFO[0m │ scraper.browser │ get_browser_instance:31 │ 🔧 Initializing Playwright Engine...
+2026-02-13 18:53:04 │ [32mINFO[0m │ scraper.browser │ get_browser_instance:34 │ 🔄 Starting Global Playwright Browser (Architect Mode)...
+2026-02-13 18:53:04 │ [32mINFO[0m │ scraper.browser │ get_browser_instance:69 │ ✅ Global Browser is now Live and Optimized.
+2026-02-13 18:53:04 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e...
+2026-02-13 18:53:04 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_360p.mp4... | Score: 436
+2026-02-13 18:53:04 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 436. Stopping search.
+2026-02-13 18:53:07 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 18:53:07 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_360p... | Score: 436
+2026-02-13 18:53:07 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/...
+2026-02-13 18:53:07 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Direct Stream | SID: 12b02376...
+2026-02-13 18:53:07 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e...
+2026-02-13 18:53:07 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_240p.mp4... | Score: 424
+2026-02-13 18:53:07 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 424. Stopping search.
+2026-02-13 18:53:09 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 18:53:09 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_240p... | Score: 424
+2026-02-13 18:53:09 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/...
+2026-02-13 18:53:09 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Direct Stream | SID: b8a4e064...
+2026-02-13 18:53:09 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://hls-cdn77.xnxx-cdn.com/w6S-mRUxU5dt6Ipn1IRr7A==,1771...
+2026-02-13 18:53:09 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://hls-cdn77.xnxx-cdn.com/w6S-mRUxU5dt6Ipn1IRr7A==,1771051983/8e62f8a2-3fa8-48d0-9d4b-b754e966b... | Score: 500
+2026-02-13 18:53:09 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 500. Stopping search.
+2026-02-13 18:53:12 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 18:53:12 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://hls-cdn77.xnxx-cdn.com/w6S-mRUxU5dt6Ipn1IRr7A==,1771051983/8e62f8a2-3fa8... | Score: 500
+2026-02-13 18:53:12 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://hls-cdn77.xnxx-cdn.com/w6S-mRUxU5dt6Ipn1IRr7A==,1771051983/8e6...
+2026-02-13 18:53:12 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Direct Stream | SID: 592c28c6...
+2026-02-13 18:53:12 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:170 │ 🛰️ Sniffer V15000 active. Deep scanning: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e...
+2026-02-13 18:53:12 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:153 │ 🎯 REAL VIDEO Found: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_360p.mp4?secure=q22gDY8W... | Score: 436
+2026-02-13 18:53:12 │ [32mINFO[0m │ scraper.sniffer │ process_candidate:156 │ ⚡ PERFECT HIT! Score: 436. Stopping search.
+2026-02-13 18:53:14 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:181 │ ⚡ Video captured! Exiting hunt loop.
+2026-02-13 18:53:14 │ [32mINFO[0m │ scraper.sniffer │ sniff_direct_video:304 │ 👑 VIDEO CAPTURED: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/video_360p... | Score: 436
+2026-02-13 18:53:14 │ [32mINFO[0m │ scraper.video_resolver │ smart_video_extractor:246 │ ✅ Sniffer captured video: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-9d4b-b754e966b741/0/...
+2026-02-13 18:53:14 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:200 │ ✅ Session for Direct Script Video | SID: 46812d53...
+2026-02-13 18:53:14 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:235 │ 🧹 Filtered out m3u8: Direct Stream
+2026-02-13 18:53:15 │ [32mINFO[0m │ handlers.url │ handle_smart_url_v130:288 │ 📤 Dispatched 3 elite links via SID protocol.
+2026-02-13 18:53:30 │ [31mERROR[0m │ proxy.stream_server │ proxy_handler:156 │ ❌ Server Error 403 | Target: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-
+2026-02-13 18:53:30 │ [31mERROR[0m │ proxy.stream_server │ proxy_handler:156 │ ❌ Server Error 403 | Target: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-
+2026-02-13 18:53:30 │ [31mERROR[0m │ proxy.stream_server │ proxy_handler:156 │ ❌ Server Error 403 | Target: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-
+2026-02-13 18:53:51 │ [31mERROR[0m │ proxy.stream_server │ proxy_handler:156 │ ❌ Server Error 403 | Target: https://mp4-cdn77.xnxx-cdn.com/8e62f8a2-3fa8-48d0-
+2026-02-13 18:56:14 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 18:57:41 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 18:59:36 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 18:59:53 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 19:01:15 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 19:05:47 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['المقاومه', 'الكهرباييه'] → توسيع: ['الكهرباييه', 'المقاومه']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['المقاومه', 'الكهرباييه'] → توسيع: ['الكهرباييه', 'المقاومه']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['المقاومه', 'الكهربيه'] → توسيع: ['الكهربيه', 'المقاومه']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['مقاومه'] → توسيع: ['مقاومه']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['الكهربا'] → توسيع: ['الكهربا']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['الكهربايي'] → توسيع: ['الكهربايي']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['كهرباء'] → توسيع: ['كهرباء']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['تمارين'] → توسيع: ['تمارين']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['تدريبات'] → توسيع: ['تدريبات']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['اسيله'] → توسيع: ['اسيله']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['اسيله'] → توسيع: ['اسيله']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['جداول'] → توسيع: ['جداول']
+2026-02-13 19:05:48 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['الموصلات'] → توسيع: ['الموصلات']
+2026-02-13 19:06:05 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['المقاومه', 'الكهرباييه'] → توسيع: ['الكهرباييه', 'المقاومه']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['المقاومه', 'الكهرباييه'] → توسيع: ['الكهرباييه', 'المقاومه']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['المقاومه', 'الكهربيه'] → توسيع: ['الكهربيه', 'المقاومه']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['مقاومه'] → توسيع: ['مقاومه']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['الكهربا'] → توسيع: ['الكهربا']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['الكهربايي'] → توسيع: ['الكهربايي']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['كهرباء'] → توسيع: ['كهرباء']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['تمارين'] → توسيع: ['تمارين']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['تدريبات'] → توسيع: ['تدريبات']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['اسيله'] → توسيع: ['اسيله']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['اسيله'] → توسيع: ['اسيله']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['جداول'] → توسيع: ['جداول']
+2026-02-13 19:06:06 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:382 │ 🔍 بحث: ['الموصلات'] → توسيع: ['الموصلات']
+2026-02-13 19:09:52 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['المقاومه', 'الكهرباييه'] → توسيع: ['المقاومه', 'الكهرباييه']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['المقاومه', 'الكهرباييه'] → توسيع: ['المقاومه', 'الكهرباييه']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['المقاومه', 'الكهربيه'] → توسيع: ['الكهربيه', 'المقاومه']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['مقاومه'] → توسيع: ['مقاوم', 'مقاومات', 'مقاومه']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['الكهربا'] → توسيع: ['كهربي', 'كهرباء', 'الكهربا', 'كهربيه', 'كهربايي', 'كهرباييه']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['الكهربايي'] → توسيع: ['الكهربايي']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['كهرباء'] → توسيع: ['كهربي', 'كهرباء', 'الكهربا', 'كهربيه', 'كهربايي', 'كهرباييه']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['تمارين'] → توسيع: ['تمارين', 'تمرين', 'اسيله', 'تدريبات', 'مساله', 'مسايل', 'سوال', 'تدريب']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['تدريبات'] → توسيع: ['تمارين', 'تمرين', 'اسيله', 'تدريبات', 'مساله', 'مسايل', 'سوال', 'تدريب']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['اسيله'] → توسيع: ['تمارين', 'تمرين', 'اسيله', 'تدريبات', 'مساله', 'مسايل', 'سوال', 'تدريب']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['جداول'] → توسيع: ['جداول', 'جدول', 'قايمه', 'ليسته', 'قوايم']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['الموصلات'] → توسيع: ['الموصلات']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['موصل'] → توسيع: ['موصلات', 'توصيل', 'موصله', 'موصل']
+2026-02-13 19:09:53 │ [32mINFO[0m │ engines.document_engine │ search_pages_by_keyword:447 │ 🔍 بحث: ['مقاومات'] → توسيع: ['مقاوم', 'مقاومات', 'مقاومه']
+2026-02-13 19:11:52 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 19:15:43 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 19:16:57 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 19:32:18 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)
+2026-02-13 19:32:57 │ [32mINFO[0m │ root │ setup_logging:94 │ 📋 Logging system initialized (Console + File rotation)

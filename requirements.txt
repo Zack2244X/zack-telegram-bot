@@ -1,0 +1,45 @@
+# Zack Bot V80 - Dependencies
+# Install: pip install -r requirements.txt
+
+# === Telegram ===
+python-telegram-bot==22.6
+Telethon==1.42.0
+
+# === AI & NLP ===
+groq==1.0.0
+openai==2.20.0
+tiktoken==0.12.0
+nltk==3.9.2
+
+# === Web Scraping ===
+playwright==1.58.0
+beautifulsoup4==4.14.3
+httpx==0.28.1
+curl_cffi==0.14.0
+yt-dlp==2026.2.4
+
+# === Audio & Media ===
+pydub==0.25.1
+
+# === Document Processing & OCR ===
+PyMuPDF==1.27.1
+pytesseract==0.3.13
+
+# === Arabic NLP ===
+PyArabic==0.6.15
+qalsadi==0.5.1
+tashaphyne==0.3.6
+Arabic-Stopwords==0.4.3
+
+# === Data & Visualization ===
+aiosqlite==0.22.1
+matplotlib==3.10.8
+wordcloud==1.9.6
+arabic-reshaper==3.0.0
+python-bidi==0.6.7
+
+# === Networking ===
+aiohttp==3.13.3
+
+# === Config ===
+python-dotenv==1.2.1

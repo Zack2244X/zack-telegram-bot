@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "zack-bot"
+version = "80.0.0"
+description = "Modular Telegram bot with AI chat, audio transcription, video extraction, and streaming proxy"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+    {name = "Zack"},
+]
+
+dependencies = [
+    "python-telegram-bot>=22.6",
+    "Telethon>=1.42.0",
+    "groq>=1.0.0",
+    "openai>=2.20.0",
+    "tiktoken>=0.12.0",
+    "nltk>=3.9.2",
+    "playwright>=1.58.0",
+    "beautifulsoup4>=4.14.3",
+    "httpx>=0.28.1",
+    "curl_cffi>=0.14.0",
+    "yt-dlp>=2026.2.4",
+    "pydub>=0.25.1",
+    "aiosqlite>=0.22.1",
+    "matplotlib>=3.10.8",
+    "wordcloud>=1.9.6",
+    "arabic-reshaper>=3.0.0",
+    "python-bidi>=0.6.7",
+    "aiohttp>=3.13.3",
+    "python-dotenv>=1.2.1",
+    "PyArabic>=0.6.15",
+    "qalsadi>=0.5.1",
+    "tashaphyne>=0.3.6",
+    "Arabic-Stopwords>=0.4.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "pytest-cov>=5.0",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[project.scripts]
+zack-bot = "main:main"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
